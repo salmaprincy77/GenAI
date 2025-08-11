@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2025-07-15T07:00:00Z",
+    "level": "ERROR",
+    "trace_id": "abc123",
+    "message": "Database connection failed",
+    "extra": {
+      "callstack": "connect -> line 45"
+    }
+  },
+  {
+    "timestamp": "2025-07-15T07:05:00Z",
+    "level": "ERROR",
+    "trace_id": "def456",
+    "message": "User authentication failed",
+    "extra": {
+      "callstack": "auth -> line 30"
+    }
+  }
+]
